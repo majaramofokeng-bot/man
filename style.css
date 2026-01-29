@@ -1,0 +1,20 @@
+header  div{
+	display: flex;
+	gap: 30px;
+	justify-content: flex-end;
+	align-items: right;
+}
+
+#hh1{
+	color: blue;
+}
+
+body{
+	background-color: green;
+	background-image: url("mhffd.jpg");
+}
+.class{
+	border: 2px dotted #f3f33f;
+	border-radius: 30px;
+	padding: 10px;
+}
